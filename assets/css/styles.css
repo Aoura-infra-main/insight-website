@@ -15,7 +15,7 @@ Inspired by the modern, premium aesthetic of products.aouragrp.com
     --grey-100: #f7f7f7;
     --grey-200: #e8e8e8;
     --grey-300: #d4d4d4;
-    --grey-400: #9a9a9a;
+    --grey-400: #666666;
     --grey-500: #777777;
     --grey-600: #555555;
     --grey-700: #333333;
@@ -52,8 +52,8 @@ Inspired by the modern, premium aesthetic of products.aouragrp.com
 
     /* Sizing & Layout */
     --nav-h: 72px;
-    --max-w: 1200px;
-    --max-width: 1200px;
+    --max-w: 1440px;
+    --max-width: 1440px;
     --article-width: 760px;
     --section-pad: 80px;
 

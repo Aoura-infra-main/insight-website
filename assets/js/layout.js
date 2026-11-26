@@ -41,7 +41,7 @@ const LayoutComponents = {
             <a href="${pathPrefix}newsroom.html" class="mobile-nav-link">Newsroom &amp; Guides</a>
             <a href="${pathPrefix}company-updates.html" class="mobile-nav-link">Company Updates</a>
             <a href="${pathPrefix}about.html" class="mobile-nav-link">About Insights</a>
-            <a href="https://store.aouragrp.com" target="_blank" rel="noopener" class="mob-shop">Order on Aoura Store &rarr;</a>
+            <a href="https://products.aouragrp.com/products.html" target="_blank" rel="noopener" class="mob-shop">Browse Aoura Products &rarr;</a>
         </div>
         <div class="nav-spacer"></div>
         `;
@@ -73,7 +73,7 @@ const LayoutComponents = {
                         <ul class="footer-col-links">
                             <li><a href="${pathPrefix}about.html">About Insights</a></li>
                             <li><a href="https://aouragrp.com" target="_blank" rel="noopener">Aoura Group &rarr;</a></li>
-                            <li><a href="https://store.aouragrp.com" target="_blank" rel="noopener">Aoura Store &rarr;</a></li>
+                            <li><a href="https://products.aouragrp.com/products.html" target="_blank" rel="noopener">All Products Catalog &rarr;</a></li>
                             <li><a href="https://products.aouragrp.com" target="_blank" rel="noopener">Aoura Products &rarr;</a></li>
                         </ul>
                     </div>
