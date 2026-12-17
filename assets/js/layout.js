@@ -99,10 +99,10 @@ const LayoutComponents = {
         const footerPlaceholder = document.getElementById('global-footer');
 
         if (headerPlaceholder) {
-            headerPlaceholder.outerHTML = this.getHeaderHTML();
+            const headerTpl = document.createElement('template'); headerTpl.innerHTML = this.getHeaderHTML().trim(); headerPlaceholder.replaceWith(headerTpl.content);
         }
         if (footerPlaceholder) {
-            footerPlaceholder.outerHTML = this.getFooterHTML();
+            const footerTpl = document.createElement('template'); footerTpl.innerHTML = this.getFooterHTML().trim(); footerPlaceholder.replaceWith(footerTpl.content);
         }
     }
 };

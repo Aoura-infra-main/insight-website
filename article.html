@@ -7,7 +7,7 @@
         (function() {
             const urlParams = new URLSearchParams(window.location.search);
             const articleId = urlParams.get('id');
-            if (articleId) {
+            if (articleId && /^[a-z0-9-]+$/.test(articleId)) {
                 window.location.replace(`articles/${articleId}.html`);
             } else {
                 window.location.replace('index.html');
